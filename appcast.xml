@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>KomBuddies</title>
+    <item>
+      <title>KomBuddies 0.3.0</title>
+      <pubDate>Wed, 23 Dec 2026 18:21:32 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;
+&lt;li&gt;KomBuddies can now update itself. Choose KomBuddies → Check for Updates…&lt;/li&gt;
+&lt;li&gt;Your library stays where it is, and the first launch of each version backs it up.&lt;/li&gt;
+&lt;li&gt;Import asks what an unclear time zone means, once per zone.&lt;/li&gt;
+&lt;li&gt;Import suggests the rider a file belongs to, and you can undo the latest import.&lt;/li&gt;
+&lt;li&gt;Rematch notes are kept when you save, and closing asks before discarding one.&lt;/li&gt;
+&lt;li&gt;Class titles and instructors appear as Peloton wrote them.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.3.0/KomBuddies-0.3.0.zip" length="4313148" type="application/octet-stream" sparkle:edSignature="t8+YgkrsDg153GQwzWAG6TekTasLPJOSX5gnhwSwQai6W8kMpb9NNe1eW7OQz3ks8ETcEhpt4PTt/84Ln55QDA==" />
+    </item>
+  </channel>
+</rss>
