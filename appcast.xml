@@ -3,22 +3,22 @@
   <channel>
     <title>KomBuddies</title>
     <item>
-      <title>KomBuddies 0.4.0</title>
-      <pubDate>Wed, 23 Dec 2026 19:12:05 GMT</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <title>KomBuddies 0.5.0</title>
+      <pubDate>Wed, 23 Dec 2026 19:36:24 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;
-&lt;li&gt;Choose who to look at once, at the top of the sidebar: one rider, or both. Every page follows. The app now opens on one rider.&lt;/li&gt;
-&lt;li&gt;Profile has moved to the foot of the sidebar. It decides whose library Refresh and edits change, and looking at a friend never changes it.&lt;/li&gt;
-&lt;li&gt;Wall has a Days view with one column a day. Drag it sideways to move through time.&lt;/li&gt;
-&lt;li&gt;Progress can show 20, 30, 45 and 60 minute rides together. Choose All.&lt;/li&gt;
-&lt;li&gt;Progress says what a change is measured from, and marks a long gap between rides of that length.&lt;/li&gt;
-&lt;li&gt;Activity shows your week at a glance, with Peloton’s calories for the last 12 weeks.&lt;/li&gt;
-&lt;li&gt;Workouts waiting for a time zone are now counted beside History instead of in a banner on every page.&lt;/li&gt;
+&lt;li&gt;Wall’s Days view now shows strength, yoga, runs and every other class beside your rides. Choose Cycling to see rides alone.&lt;/li&gt;
+&lt;li&gt;Wall switches between Blocks and List. Press any workout in either to open it.&lt;/li&gt;
+&lt;li&gt;Friends keeps one date range across its tabs, so Shared history and Power give the same score.&lt;/li&gt;
+&lt;li&gt;With one rider chosen, Friends asks who to compare. That rider’s rides are in History.&lt;/li&gt;
+&lt;li&gt;Strive and History say so when they show one rider while you compare two.&lt;/li&gt;
+&lt;li&gt;Year shows Trends once there are two years to compare.&lt;/li&gt;
+&lt;li&gt;Back is always at the top left of a ride or class.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.4.0/KomBuddies-0.4.0.zip" length="4538328" type="application/octet-stream" sparkle:edSignature="uo4HO5zgCsUv+USLC9dnAGIchLvtHe7D5KHlyxFYXJBnmQ/3mFAemFkidNi13IULmlU5GjQpAXuj/zJtV8i2Dg==" />
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.5.0/KomBuddies-0.5.0.zip" length="4616472" type="application/octet-stream" sparkle:edSignature="wSkjL/YJLLpJf64AJRG5V0GvfBC7yOxgRenQa4vXkUL/x8Kxd2U/ExKCwAPoLsdaALcNQleL7rggJ3nkugsTBA==" />
     </item>
   </channel>
 </rss>
