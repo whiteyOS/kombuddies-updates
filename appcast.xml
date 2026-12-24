@@ -3,20 +3,19 @@
   <channel>
     <title>KomBuddies</title>
     <item>
-      <title>KomBuddies 0.9.0</title>
-      <pubDate>Thu, 24 Dec 2026 05:40:05 GMT</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <title>KomBuddies 0.9.1</title>
+      <pubDate>Thu, 24 Dec 2026 06:51:24 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;
-&lt;li&gt;Progress opens on one plain sentence, such as “You’re 19 W stronger than in January.” With a friend, it says who gained more against their own start.&lt;/li&gt;
-&lt;li&gt;The power line is steadier. One easy ride hardly moves it, and a jump counts once a second ride backs it up. Your numbers may shift by a watt or two.&lt;/li&gt;
-&lt;li&gt;All shows at how many lengths you got stronger, and its four charts fit in the smallest window.&lt;/li&gt;
-&lt;li&gt;Friends now asks who did better. Each ride is set against that rider’s own usual power, so the stronger rider doesn’t win every time. Press a class to see both rides side by side.&lt;/li&gt;
-&lt;li&gt;Comparing average watts is still there, under Watts.&lt;/li&gt;
+&lt;li&gt;Class names on the Wall now fit inside their bricks. The solid part of a brick shows how long the ride was.&lt;/li&gt;
+&lt;li&gt;The Wall and every list use more of a large window, with bigger bricks, rows and text.&lt;/li&gt;
+&lt;li&gt;When two riders can’t be compared, Progress gives the real reason, such as a gap that ended one line.&lt;/li&gt;
+&lt;li&gt;Progress tells a drop as power: “Your 30 min power is down 21 W since January.”&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.9.0/KomBuddies-0.9.0.zip" length="4883185" type="application/octet-stream" sparkle:edSignature="apWDX0KvUPUkl2iAGaJfmUtVpozdzBoE8UfM4l/XmZPzPtXWpoVahisxaY89r0TYdN7J8OHYnLZBXEvXn4acBA==" />
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.9.1/KomBuddies-0.9.1.zip" length="4892632" type="application/octet-stream" sparkle:edSignature="NFniQkRcsqlaRNlZn4gOE5ufO014R6L4pNTrbg2p9NRqKOmY8SDS+NPMTcv20XRidyYAujbEVx+QOF9mCNuPBg==" />
     </item>
   </channel>
 </rss>
