@@ -3,19 +3,19 @@
   <channel>
     <title>KomBuddies</title>
     <item>
-      <title>KomBuddies 0.9.1</title>
-      <pubDate>Thu, 24 Dec 2026 06:51:24 GMT</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <title>KomBuddies 0.10.0</title>
+      <pubDate>Thu, 24 Dec 2026 07:34:25 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;
-&lt;li&gt;Class names on the Wall now fit inside their bricks. The solid part of a brick shows how long the ride was.&lt;/li&gt;
-&lt;li&gt;The Wall and every list use more of a large window, with bigger bricks, rows and text.&lt;/li&gt;
-&lt;li&gt;When two riders can’t be compared, Progress gives the real reason, such as a gap that ended one line.&lt;/li&gt;
-&lt;li&gt;Progress tells a drop as power: “Your 30 min power is down 21 W since January.”&lt;/li&gt;
+&lt;li&gt;KomBuddies opens on this week for you and your friend, with one sentence on who rode more. If this week can’t be compared yet, it opens the latest one that can and says why.&lt;/li&gt;
+&lt;li&gt;One line says what came in since you last looked, such as “3 new rides since Sunday: 2 from Nell, 1 from Otis.” Press it to see them. It stays until you do.&lt;/li&gt;
+&lt;li&gt;Every page starts with both of you. Choose one name at the top of the sidebar to see one rider.&lt;/li&gt;
+&lt;li&gt;Rides from Refresh now show on the Wall before you import a CSV, and Refresh brings you back to this week.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.9.1/KomBuddies-0.9.1.zip" length="4892632" type="application/octet-stream" sparkle:edSignature="NFniQkRcsqlaRNlZn4gOE5ufO014R6L4pNTrbg2p9NRqKOmY8SDS+NPMTcv20XRidyYAujbEVx+QOF9mCNuPBg==" />
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.10.0/KomBuddies-0.10.0.zip" length="4952427" type="application/octet-stream" sparkle:edSignature="ItHCIbYQYwKTNYu32QUMu++B5qnO3P4iAjlrz1/pJ7TjCczwWv2W3THLVDDPLwiyiIwuSePu7jCMn0S1M3WDCA==" />
     </item>
   </channel>
 </rss>
