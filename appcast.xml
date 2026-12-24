@@ -3,23 +3,20 @@
   <channel>
     <title>KomBuddies</title>
     <item>
-      <title>KomBuddies 0.8.0</title>
-      <pubDate>Thu, 24 Dec 2026 05:06:39 GMT</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <title>KomBuddies 0.9.0</title>
+      <pubDate>Thu, 24 Dec 2026 05:40:05 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;
-&lt;li&gt;The Wall is new. It shows eight weeks at a time, fits in the window and says in one sentence how they went.&lt;/li&gt;
-&lt;li&gt;With a friend, the Wall says who rode more, and a mark beside each date shows who led that week. You are violet, your friend is orange.&lt;/li&gt;
-&lt;li&gt;Every ride on the Wall is a brick with its name on it. Press a week to see its days, or a ride to open it. If your friend took the same class, you see both rides side by side.&lt;/li&gt;
-&lt;li&gt;Four tiles change what the Wall is about: Minutes, Rides, Above usual, and Output or Same class.&lt;/li&gt;
-&lt;li&gt;Move through the weeks with ‹ ›, the arrow keys or the strip at the bottom. Blocks, List and the Power, Heart and Legs colors are gone. To look up a ride by name, use Find in History.&lt;/li&gt;
-&lt;li&gt;Activity says when the month or week it compares with is missing workouts.&lt;/li&gt;
-&lt;li&gt;Progress keeps the ride length you chose when you visit another page.&lt;/li&gt;
-&lt;li&gt;Strive’s calendar starts on Monday, and two tiles in Year say more clearly what they count.&lt;/li&gt;
+&lt;li&gt;Progress opens on one plain sentence, such as “You’re 19 W stronger than in January.” With a friend, it says who gained more against their own start.&lt;/li&gt;
+&lt;li&gt;The power line is steadier. One easy ride hardly moves it, and a jump counts once a second ride backs it up. Your numbers may shift by a watt or two.&lt;/li&gt;
+&lt;li&gt;All shows at how many lengths you got stronger, and its four charts fit in the smallest window.&lt;/li&gt;
+&lt;li&gt;Friends now asks who did better. Each ride is set against that rider’s own usual power, so the stronger rider doesn’t win every time. Press a class to see both rides side by side.&lt;/li&gt;
+&lt;li&gt;Comparing average watts is still there, under Watts.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.8.0/KomBuddies-0.8.0.zip" length="4839363" type="application/octet-stream" sparkle:edSignature="Tz3wxHJeUskzKZZ1xgWQjn0cpESNb1xUbJJGK29SwuvEpb0iL0e+ETtUwuoS6MMzWPPzEkzh4UY9sCqvPVOpCA==" />
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.9.0/KomBuddies-0.9.0.zip" length="4883185" type="application/octet-stream" sparkle:edSignature="apWDX0KvUPUkl2iAGaJfmUtVpozdzBoE8UfM4l/XmZPzPtXWpoVahisxaY89r0TYdN7J8OHYnLZBXEvXn4acBA==" />
     </item>
   </channel>
 </rss>
