@@ -3,19 +3,18 @@
   <channel>
     <title>KomBuddies</title>
     <item>
-      <title>KomBuddies 0.10.0</title>
-      <pubDate>Thu, 24 Dec 2026 07:34:25 GMT</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <title>KomBuddies 0.11.0</title>
+      <pubDate>Thu, 24 Dec 2026 09:11:28 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;
-&lt;li&gt;KomBuddies opens on this week for you and your friend, with one sentence on who rode more. If this week can’t be compared yet, it opens the latest one that can and says why.&lt;/li&gt;
-&lt;li&gt;One line says what came in since you last looked, such as “3 new rides since Sunday: 2 from Nell, 1 from Otis.” Press it to see them. It stays until you do.&lt;/li&gt;
-&lt;li&gt;Every page starts with both of you. Choose one name at the top of the sidebar to see one rider.&lt;/li&gt;
-&lt;li&gt;Rides from Refresh now show on the Wall before you import a CSV, and Refresh brings you back to this week.&lt;/li&gt;
+&lt;li&gt;The strip with every week is now on the page of one week too. Press or drag it to move to another week.&lt;/li&gt;
+&lt;li&gt;Hold Option and scroll over the Wall to see fewer or more weeks, from one week in days up to 26. The week under the pointer stays where it is. ⌘+ and ⌘− do the same.&lt;/li&gt;
+&lt;li&gt;Hold Shift and scroll to go side to side, a week at a time.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.10.0/KomBuddies-0.10.0.zip" length="4952427" type="application/octet-stream" sparkle:edSignature="ItHCIbYQYwKTNYu32QUMu++B5qnO3P4iAjlrz1/pJ7TjCczwWv2W3THLVDDPLwiyiIwuSePu7jCMn0S1M3WDCA==" />
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.11.0/KomBuddies-0.11.0.zip" length="4973208" type="application/octet-stream" sparkle:edSignature="UFDyAMQyFXjuiB2Qpivtb94HdbkLe3QZ5UnMsx36prtvi9dXqdSzCcVsNPn8n7Pr/jQFHE/Abyk8yBBC+MohBw==" />
     </item>
   </channel>
 </rss>
