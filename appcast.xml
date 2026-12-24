@@ -3,22 +3,26 @@
   <channel>
     <title>KomBuddies</title>
     <item>
-      <title>KomBuddies 0.5.0</title>
-      <pubDate>Wed, 23 Dec 2026 19:36:24 GMT</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <title>KomBuddies 0.7.0</title>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;
-&lt;li&gt;Wall’s Days view now shows strength, yoga, runs and every other class beside your rides. Choose Cycling to see rides alone.&lt;/li&gt;
-&lt;li&gt;Wall switches between Blocks and List. Press any workout in either to open it.&lt;/li&gt;
-&lt;li&gt;Friends keeps one date range across its tabs, so Shared history and Power give the same score.&lt;/li&gt;
-&lt;li&gt;With one rider chosen, Friends asks who to compare. That rider’s rides are in History.&lt;/li&gt;
-&lt;li&gt;Strive and History say so when they show one rider while you compare two.&lt;/li&gt;
-&lt;li&gt;Year shows Trends once there are two years to compare.&lt;/li&gt;
-&lt;li&gt;Back is always at the top left of a ride or class.&lt;/li&gt;
+&lt;li&gt;The sidebar is down to six pages: Progress, Wall, Activity, Year, History and Friends. Strive is now in Progress, Streaks is in History, and bikes and data are in Settings.&lt;/li&gt;
+&lt;li&gt;Activity, Year, History and Friends each fit in the window and start with the answer in one sentence.&lt;/li&gt;
+&lt;li&gt;History’s Calendar shows you and a friend together. Press a day to see its workouts.&lt;/li&gt;
+&lt;li&gt;Find, in History, searches every workout as you type. Try “april climb”. It replaces List.&lt;/li&gt;
+&lt;li&gt;Streaks says who leads. Each streak runs to that rider’s own latest day, and you can press any streak to read about it. Replay and ranking are gone.&lt;/li&gt;
+&lt;li&gt;Activity compares your week or month with the same days of the one before. With a friend it says who is ahead.&lt;/li&gt;
+&lt;li&gt;Activity also shows which muscles your strength classes worked, and lets you star favorite classes and instructors.&lt;/li&gt;
+&lt;li&gt;Friends suggests one class to try. Save it, see another, or choose Not for me, which you can undo. Your own notes are under My notes.&lt;/li&gt;
+&lt;li&gt;To compare power with a friend, open Classes you both did in Friends, then Who rode harder?&lt;/li&gt;
+&lt;li&gt;In Year, comparing years and the recap are under Compare and recap. Power is on Progress.&lt;/li&gt;
+&lt;li&gt;Progress keeps the result from your old bike until the new one has enough rides.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.5.0/KomBuddies-0.5.0.zip" length="4616472" type="application/octet-stream" sparkle:edSignature="wSkjL/YJLLpJf64AJRG5V0GvfBC7yOxgRenQa4vXkUL/x8Kxd2U/ExKCwAPoLsdaALcNQleL7rggJ3nkugsTBA==" />
+      <enclosure url="https://github.com/whiteyOS/kombuddies-updates/releases/download/v0.7.0/KomBuddies-0.7.0.zip" length="5129957" type="application/octet-stream" sparkle:edSignature="5kBT4CHj+ddebRPWWs7Gdlb4QOx5yVrPnMseYHYc2GommCnG2gRgHkMa4+0f1AwIM3kS0q9J2Y57ycXRMzV6Ag==" />
     </item>
   </channel>
 </rss>
